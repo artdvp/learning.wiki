@@ -81,30 +81,30 @@ Group
 
 ## Challange
 
-http://game.rop.sh/ ← เว็บจากทีมงาน 2600
-http://vulnhub.com/ ← รวม vm ที่มีช่องโหว่มาให้ลองแฮก เช่น owasp bwa รวมช่องโหว่เว็บ
-http://www.amanhardikar.com/mindmap... ←  รวม vm ที่มีช่องโหว่มาให้ลองแฮก
-https://www.pentesterlab.com/exerci... ← รวม vm ที่มีช่องโหว่มาให้ลองแฮกเน้น web security
-http://www.root-me.org/en/Challenge... ← challenge ให้ลองแฮกช่องโหว่หลายหมวดแบบง่ายๆ - ยาก
-https://www.hacking-lab.com/index.h... ← challenge ให้ลองแฮก
-https://microcorruption.com/login ← challenge reverse engineering
-http://exploit-exercises.com/ ← challenge exploitation (vm)
-http://overthewire.org/wargames/ ← มีหลายหมวดเน้น exploitation บนเครื่อง server เค้าจริง ๆ
-https://github.com/SpiderLabs/Crypt... ← เว็บช่องโหว่ crypto แฮกเว็บถอดรหัส for code breaker !
-http://cryptopals.com/ ← เว็บช่องโหว่ crypto แฮกเว็บถอดรหัส for code breaker !
-https://ctftime.org/ ← เว็บไว้ติดตามแข่งขัน hacking capture-the-flag ที่จัดเกือบทุกเดือน *อันนี้ยาก*
-https://lab.pentestit.ru/ ← Pentest Lab ให้ VPN เข้าไปแฮกจำลองเป็น network องค์กรได้ฟรี
+- http://game.rop.sh/ ← เว็บจากทีมงาน 2600
+- http://vulnhub.com/ ← รวม vm ที่มีช่องโหว่มาให้ลองแฮก เช่น owasp bwa รวมช่องโหว่เว็บ
+- http://www.amanhardikar.com/mindmap... ←  รวม vm ที่มีช่องโหว่มาให้ลองแฮก
+- https://www.pentesterlab.com/exerci... ← รวม vm ที่มีช่องโหว่มาให้ลองแฮกเน้น web security
+- http://www.root-me.org/en/Challenge... ← challenge ให้ลองแฮกช่องโหว่หลายหมวดแบบง่ายๆ - ยาก
+- https://www.hacking-lab.com/index.h... ← challenge ให้ลองแฮก
+- https://microcorruption.com/login ← challenge reverse engineering
+- http://exploit-exercises.com/ ← challenge exploitation (vm)
+- http://overthewire.org/wargames/ ← มีหลายหมวดเน้น exploitation บนเครื่อง server เค้าจริง ๆ
+- https://github.com/SpiderLabs/Crypt... ← เว็บช่องโหว่ crypto แฮกเว็บถอดรหัส for code breaker !
+- http://cryptopals.com/ ← เว็บช่องโหว่ crypto แฮกเว็บถอดรหัส for code breaker !
+- https://ctftime.org/ ← เว็บไว้ติดตามแข่งขัน hacking capture-the-flag ที่จัดเกือบทุกเดือน *อันนี้ยาก*
+- https://lab.pentestit.ru/ ← Pentest Lab ให้ VPN เข้าไปแฮกจำลองเป็น network องค์กรได้ฟรี
 
 ## Work
 
-แฮกอะไรเอ่ยได้ตังด้วย? แฮกเว็บในโครงการ Bug Bounty แฮกได้แจกตัง!
-https://bugcrowd.com/list-of-bug-bo...
-https://hackerone.com/programs
-เจอ ช่องโหว่ที่ยังไม่โดนแพทช์ในซอฟต์แวร์ที่คนใช้เยอะ ๆ ? จ่ายเลยดีกว่าขั้นต่ำ 3 หมื่นบาท
-http://zerodayinitiative.com/about/...
-ที่อื่น ๆ ที่รับซื้อช่องโหว่ร้ายแรง
-https://www.netragard.com/zero-day-...
-https://www.zerodium.com/program.ht...
+> แฮกอะไรเอ่ยได้ตังด้วย? แฮกเว็บในโครงการ Bug Bounty แฮกได้แจกตัง!
+- https://bugcrowd.com/list-of-bug-bo...
+- https://hackerone.com/programs
+> เจอ ช่องโหว่ที่ยังไม่โดนแพทช์ในซอฟต์แวร์ที่คนใช้เยอะ ๆ ? จ่ายเลยดีกว่าขั้นต่ำ 3 หมื่นบาท
+- http://zerodayinitiative.com/about/...
+> ที่อื่น ๆ ที่รับซื้อช่องโหว่ร้ายแรง
+- https://www.netragard.com/zero-day-...
+- https://www.zerodium.com/program.ht...
 
-แฮกเป็นแล้วหางานแฮกในไทยทำที่ไหนเค้าแฮกกัน? 
-https://www.facebook.com/notes/2600...
+> แฮกเป็นแล้วหางานแฮกในไทยทำที่ไหนเค้าแฮกกัน? 
+- https://www.facebook.com/notes/2600...
