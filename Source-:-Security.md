@@ -78,6 +78,7 @@ Group
 
 - http://dfir.org/?q=node%2F8
 - https://www.sans.edu/cyber-research/book-reviews/article/security-books-best
+- [PDF Book](https://drive.google.com/drive/folders/1SzNBvNVPAXaRT3VdpW5_B8V1QeEh53wT?usp=sharing)
 
 ## Challange
 
@@ -94,10 +95,6 @@ Group
 - http://cryptopals.com/ ← เว็บช่องโหว่ crypto แฮกเว็บถอดรหัส for code breaker !
 - https://ctftime.org/ ← เว็บไว้ติดตามแข่งขัน hacking capture-the-flag ที่จัดเกือบทุกเดือน *อันนี้ยาก*
 - https://lab.pentestit.ru/ ← Pentest Lab ให้ VPN เข้าไปแฮกจำลองเป็น network องค์กรได้ฟรี
-
-## Ebook
-
-- [Book](https://drive.google.com/drive/folders/1SzNBvNVPAXaRT3VdpW5_B8V1QeEh53wT?usp=sharing)
 
 ## Work
 
