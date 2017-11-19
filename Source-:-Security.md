@@ -95,6 +95,10 @@ Group
 - https://ctftime.org/ ← เว็บไว้ติดตามแข่งขัน hacking capture-the-flag ที่จัดเกือบทุกเดือน *อันนี้ยาก*
 - https://lab.pentestit.ru/ ← Pentest Lab ให้ VPN เข้าไปแฮกจำลองเป็น network องค์กรได้ฟรี
 
+## Ebook
+
+- [Book](https://drive.google.com/drive/folders/1SzNBvNVPAXaRT3VdpW5_B8V1QeEh53wT?usp=sharing)
+
 ## Work
 
 > แฮกอะไรเอ่ยได้ตังด้วย? แฮกเว็บในโครงการ Bug Bounty แฮกได้แจกตัง!
