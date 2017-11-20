@@ -37,6 +37,9 @@
 - The Tangled Web A Guide to Securing Modern Web 
 - https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/playlists
 - https://www.facebook.com/whitehat
+- http://dfir.org/?q=node%2F8
+- https://www.sans.edu/cyber-research/book-reviews/article/security-books-best
+- [PDF Book](https://drive.google.com/drive/folders/1SzNBvNVPAXaRT3VdpW5_B8V1QeEh53wT?usp=sharing)
 
 Group
 
@@ -73,12 +76,6 @@ Group
 - https://exploit-exercises.com/
 - https://www.reddit.com/r/netsec/
 - http://seclists.org/fulldisclosure/
-
-## Book
-
-- http://dfir.org/?q=node%2F8
-- https://www.sans.edu/cyber-research/book-reviews/article/security-books-best
-- [PDF Book](https://drive.google.com/drive/folders/1SzNBvNVPAXaRT3VdpW5_B8V1QeEh53wT?usp=sharing)
 
 ## Challange
 
