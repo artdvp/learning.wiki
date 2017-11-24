@@ -1,7 +1,7 @@
 # Security Map
 
-https://cybermap.kaspersky.com/
-http://hp.ipviking.com/
+- https://cybermap.kaspersky.com/
+- http://hp.ipviking.com/
 
 Code of Ethics
 
@@ -62,3 +62,70 @@ Time to Start "Thinking" like a Hacker
 - Fundamentals of Information Security
 - Terminology
 - The Technology Triangle
+
+Speak like a Hacker
+
+- Explit
+- Hack value
+- Vulnerability
+- Target of Eavaluation
+- Zero-day Attack
+- Daisy-chaining
+
+The Technology Triangle
+
+- Usability - GUI
+- Security - Restrictions
+- Functionality - Features
+
+Quote
+
+```
+We live in a society exquisitely dependent on science and technology, in which hardly anyone knows anything about science and technology. 
+--- Carl Sagan
+```
+
+Understanding What You Face
+
+- Security Threats
+  - Hosts
+    - Footprinting 
+    - Physical Security
+    - Passwords > weak
+    - Malware
+    - Denial of Service
+    - Unauthorized Access
+    - Privilege Escalation
+    - Back Doors
+  - Natural
+    - Earthquakes
+    - Hurricanse
+    - Floods
+    - Natural Distane
+  - Physical
+   - Theft
+   - Impact
+   - Power
+   - End of Life
+  - Application 
+   - Configuration
+   - Buffer Overflow 
+   - Lazy Coding
+   - Data/Input Validation
+  - Human 
+   - Malicious Employees
+   - Lack of Trianing
+   - Social Networking
+   - Hackers
+  - Network
+   - Sniffing/Eavesdropping
+   - ARP Poisoning
+   - DoS
+   - Spoofing
+- Attack vectors
+  - External
+  - Foreign Countries
+  - Internal
+
+- IPv6
+
