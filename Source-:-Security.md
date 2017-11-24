@@ -45,8 +45,6 @@ Group
 
 - https://www.facebook.com/groups/anachakhacker/
 
-
-
 ## Link Review
 
 - https://www.slideshare.net/ammarit/mini-ctf-workshop-dump
