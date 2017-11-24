@@ -68,12 +68,25 @@ Group
 - https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/
 - https://www.corelan.be/index.php/articles/
 
+## Blog Thai
 
-## Lab
+[+] แฮกช่องโหว่ Memory Corruption ทั้งหลาย เว็บภาษาไทยจาก sleepya 
+
+- https://thtutz.blogspot.com/p/exploit-linux.html (บทความ) tutorial จาก corelan (มีหลาย part กดไปเรื่อย ๆ) 
+- https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/ (บทความ) 
+- https://www.corelan.be/index.php/articles/ (หรือดูหมวด Exploit Writing Tutorials จากล่างขึ้นบน )
+- http://exploit-exercises.com/ challenge แบบง่าย-ยาก อยู่ใน VM เริ่มจาก Protostar ไป Fusion (เป็น VM ให้โหลดไปลองแฮก)
+
+
+## News
 
 - https://exploit-exercises.com/
 - https://www.reddit.com/r/netsec/
 - http://seclists.org/fulldisclosure/
+
+## Coding
+
+- c.learncodethehardway.org/book/
 
 ## Challange
 
