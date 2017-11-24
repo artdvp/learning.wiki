@@ -46,3 +46,19 @@ Configure your virtual network
 
 The Host Machine
 https://www.microsoft.com/en-us/evalcenter/
+
+Quote
+
+```
+If you know the enemy and know yourself, you need not fear the result of hundred battles.
+If you know yourself but not the enemy, for every victory gained you will also suffer a defeat.
+If you know neither the enemy nor yourself, you will succemb in every battle
+--- Sun Tzu, The Art of War
+```
+
+Time to Start "Thinking" like a Hacker
+
+- Hacking vs. Ethical Hacking
+- Fundamentals of Information Security
+- Terminology
+- The Technology Triangle
