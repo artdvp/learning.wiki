@@ -9,6 +9,8 @@
 ## Web Learning Hacking
 
 - https://www.root-me.org/
+- http://overthewire.org/wargames/
+- https://www.cybrary.it/
 
 ## Way IT Security
 
@@ -49,7 +51,6 @@ Group
 
 - https://www.slideshare.net/ammarit/mini-ctf-workshop-dump
 - https://www.techtalkthai.com/owasp-top-10-2017-rc1/
-- https://www.cybrary.it/
 - https://docs.google.com/spreadsheets/d/1Giqjr1_xCdAsXvS5wEW-ZzKpTwM8lk74SIL2NRbOqCA/edit#gid=0
 
 - https://github.com/isislab/Hack-Night
