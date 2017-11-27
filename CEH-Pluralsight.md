@@ -129,4 +129,14 @@ Understanding What You Face
 - IPv6
 
 > Hacking Defined
-> Exploiting a System Vulnerabilities and Security Controls to Gain Access to System Resources and Features, Outside the Creator's Original Purpose.
+>> Exploiting a System Vulnerabilities and Security Controls to Gain Access to System Resources and Features, Outside the Creator's Original Purpose.
+
+Skills Should an Ethical Hacker Have
+- Expert with Programs and Networks
+- Proficient with Vulnerability Research 
+- Mastery with Diverse Hacking Techniques 
+- Follow a Strict code of Conduct
+- Explicit Permissions in Writing
+- Use the same Tactics & Strategies
+- No mean NO!
+- Report All of Your Results
