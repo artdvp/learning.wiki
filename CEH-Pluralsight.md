@@ -126,6 +126,7 @@ Understanding What You Face
   - External
   - Foreign Countries
   - Internal
-
 - IPv6
 
+> Hacking Defined
+> Exploiting a System Vulnerabilities and Security Controls to Gain Access to System Resources and Features, Outside the Creator's Original Purpose.
