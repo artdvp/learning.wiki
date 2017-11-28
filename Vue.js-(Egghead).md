@@ -10,7 +10,7 @@
 
 1. goto codepen.io
 2. using methods
-3. ref : [codepen vue filters](https://codepen.io/artdvp/pen/yoYLxa)
+3. ref : [codepen vue components](https://codepen.io/artdvp/pen/yoYLxa)
 
 ## 3. Create Filters in Vue.js
 
