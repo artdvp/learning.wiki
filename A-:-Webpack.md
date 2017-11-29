@@ -37,6 +37,9 @@ export default {
         publicPath: '/'
     },
     resolve: {
+        alies: {
+            vue: 'vue/dist/vue.min.js'
+        },
         extensions: ['.js','.vue']
     },
     module: {
