@@ -2,7 +2,7 @@
 
 install
 
-```
+```sh
 $ npm install -g webpack
 $ npm install -g webpack-dev-server
 ```
@@ -14,7 +14,7 @@ $ npm stall --save babel@6.23.0 babel-preset-env@1.6.1 babel-register@6.26.0
 ```
 and use file .babelrc
 
-```
+```js
 {
   "preset": "env"
 }
