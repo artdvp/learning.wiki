@@ -3,7 +3,8 @@
 ## Docker
 
 > Docker
-- https://www.docker.com/
+- Main site > https://www.docker.com/
+- hub > https://hub.docker.com/
 
 ## Static Site
 
