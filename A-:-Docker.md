@@ -58,3 +58,27 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 ```sh
 $ docker exec -it 057 bash
 ```
+
+# create new file
+
+```
+root@057e34236f25:/var/www/html# ls -l
+total 0
+root@057e34236f25:/var/www/html# touch index.html
+root@057e34236f25:/var/www/html# echo "Hello Docker" > index.html
+root@057e34236f25:/var/www/html# cat index.html
+```
+# go to browser 
+
+> enter localhost:8866 will see Hello Docker
+
+# remove
+
+```
+$ docker ps -a
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                  NAMES
+057e34236f25        php:7.2.0-apache    "docker-php-entryp..."   10 minutes ago      Up 10 minutes       0.0.0.0:8866->80/tcp   infallible_nightingale
+PS E:\artdvp-docker> docker rm -f infallible_nightingale
+infallible_nightingale
+PS E:\artdvp-docker> docker ps -a
+```
