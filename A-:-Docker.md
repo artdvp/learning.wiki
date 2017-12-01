@@ -106,3 +106,9 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: example
 ```
+
+# Docker run compose
+
+```sh
+$ docker-compose up
+```
