@@ -82,3 +82,27 @@ PS E:\artdvp-docker> docker rm -f infallible_nightingale
 infallible_nightingale
 PS E:\artdvp-docker> docker ps -a
 ```
+
+# Docker Compose
+
+> create new file docker-compose.yml
+
+```yml
+version: '3.1'
+
+services:
+
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_PASSWORD: example
+
+  mysql:
+    image: mysql:5.7
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: example
+```
