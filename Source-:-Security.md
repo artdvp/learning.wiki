@@ -123,3 +123,8 @@ Group
 
 > BTC Steal
 - https://pastebin.com/jCDFcESz
+
+## Course Paid
+
+>  Basic Penetration Testing Online Course in Thai language
+- https://learner-security.teachable.com/p/basic-penetration-tester-online-course-in-thai-language
