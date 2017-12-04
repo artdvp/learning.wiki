@@ -118,3 +118,8 @@ Group
 
 > แฮกเป็นแล้วหางานแฮกในไทยทำที่ไหนเค้าแฮกกัน? 
 - https://www.facebook.com/notes/2600...
+
+## Hacking Real
+
+> BTC Steal
+- https://pastebin.com/jCDFcESz
