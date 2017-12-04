@@ -8,9 +8,9 @@
 
 ## Web Learning Hacking
 
-- https://www.root-me.org/
-- http://overthewire.org/wargames/
-- https://www.cybrary.it/
+- CTF : https://www.root-me.org/
+- CTF : http://overthewire.org/wargames/
+- Course : https://www.cybrary.it/
 
 ## Way IT Security
 
