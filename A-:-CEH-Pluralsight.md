@@ -5,8 +5,7 @@
 
 Code of Ethics
 
-https://www.eccouncil.org/code-of-ethics/
-
+- [CEH eccouncil](https://www.eccouncil.org/code-of-ethics/)
 - Privacy
 - Intellectual property
 - Disclosure
@@ -15,7 +14,6 @@ https://www.eccouncil.org/code-of-ethics/
 - Illegal Activities
 - Authorization
 - Disclosure
-
 
 > Practice builds knowledge, knowledge builds confidence -- SuperDale
 
@@ -175,3 +173,5 @@ Method
 - Cameras 
 - Database
 
+> If it wasn't "hard", everyone would do it.... "hard" is what makes "it" great.
+> -- Tom Hanks (League of their Own)
