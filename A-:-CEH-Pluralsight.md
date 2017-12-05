@@ -200,4 +200,18 @@ Lean it, Love it, Live it
 
 - https://www.vdalabs.com/
 
-- Auditing tools like SCI Understand
+- Auditing tools like SCI Understand >> https://scitools.com/
+
+```c
+// .c file
+// .h file
+Build
+// make hello
+// gcc -o hello hello.c
+```
+
+```
+cl ptrs.c /Zi
+```
+
+- https://app.pluralsight.com/player?course=code-auditing-security-hackers-developers
