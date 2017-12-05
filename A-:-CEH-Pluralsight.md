@@ -177,3 +177,23 @@ Method
 > -- Tom Hanks (League of their Own)
 
 Lean it, Love it, Live it
+
+- 50/50 rule
+- Eliminate that which is false
+- Sherlock Holmes
+
+- Microsoft Threat Modeling Tools 2016
+- procexp.exe
+- PE Explorer
+- Golden FTP Server
+- Mandiant Red Curtian
+- COMRaider
+- Understand
+- PeachFuzz..
+- Immunity Debugger
+- Wireshark
+- PeachValid..
+- WinDbg
+- 010 Editor
+- IDA Demo
+- Microsoft Threat Modeling Tools 2016
