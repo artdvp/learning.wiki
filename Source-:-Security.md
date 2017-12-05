@@ -10,6 +10,7 @@
 
 - CTF : https://www.root-me.org/
 - CTF : http://overthewire.org/wargames/
+- CTF : https://blitz.ctf365.com/
 - Course : https://www.cybrary.it/
 
 ## Tutorials
@@ -89,10 +90,33 @@ Group
 - https://exploit-exercises.com/
 - https://www.reddit.com/r/netsec/
 - http://seclists.org/fulldisclosure/
+- https://warroom.securestate.com/
+- http://adventofcode.com/
+- https://blog.rapid7.com/2017/11/30/announcing-the-metasploitable3-community-ctf/
+- http://www.securityfocus.com/
+- http://hackerstorm.co.uk/
+- https://www.eccouncil.org/
+- https://www.securitymagazine.com/
+- https://cloudblogs.microsoft.com/microsoftsecure/category/cybersecurity/
+- https://blogs.technet.microsoft.com/mmpc/
+- http://www.zdnet.com/topic/security/
+
+##  News TH
+
+- https://incognitolab.com/
 
 ## Coding
 
 - c.learncodethehardway.org/book/
+
+## Write Up
+
+> Writeup:ThailandCTF 2017 [Reverse 400-Roger_Nelson]
+- https://www.facebook.com/notes/thatchapatt-kesornsri/writeupthailandctf-2017-reverse-400-roger_nelson/1706017752750690/
+
+## Follow Up
+
+- https://twitter.com/taylopet
 
 ## Challange
 
