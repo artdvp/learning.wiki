@@ -175,3 +175,5 @@ Method
 
 > If it wasn't "hard", everyone would do it.... "hard" is what makes "it" great.
 > -- Tom Hanks (League of their Own)
+
+Lean it, Love it, Live it
