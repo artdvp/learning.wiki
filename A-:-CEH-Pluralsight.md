@@ -197,3 +197,7 @@ Lean it, Love it, Live it
 - 010 Editor
 - IDA Demo
 - Microsoft Threat Modeling Tools 2016
+
+- https://www.vdalabs.com/
+
+- Auditing tools like SCI Understand
