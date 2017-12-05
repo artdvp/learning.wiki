@@ -140,3 +140,38 @@ Skills Should an Ethical Hacker Have
 - Use the same Tactics & Strategies
 - No mean NO!
 - Report All of Your Results
+
+Method
+
+- Info Gathering
+- Exposure Study
+- Physical
+- SQL Injection
+- Web App
+- Source Code
+- Stolen Mobile Devices
+- Social Engineering
+- Password
+- DoS
+- Wirelesss
+- IDS
+- Firewall
+- Routers & Switches
+- Internal Network
+- External Network
+- Email
+- Telcom
+- Mobile Device
+- Data Leakage
+- SAP
+- File integrity
+- Log Management
+- Virus/Trojan
+- VPN
+- Cloud
+- VM's 
+- WarDialing
+- VoIP
+- Cameras 
+- Database
+
