@@ -3,6 +3,11 @@
 - https://cybermap.kaspersky.com/
 - http://hp.ipviking.com/
 
+# Tools
+
+- ichidanv34wrx7m7.onion  > onion search
+- 
+
 Code of Ethics
 
 - [CEH eccouncil](https://www.eccouncil.org/code-of-ethics/)
