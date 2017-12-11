@@ -150,3 +150,23 @@ function fun2() {
   console.log(output);
 }
 ```
+
+#### Return a Value from a Function with Return
+
+```
+
+// Example
+function minusSeven(num) {
+  return num - 7;
+}
+
+function timesFive(val) {
+  return val * 5;
+}
+// Only change code below this line
+var an = timesFive(10);
+
+
+// 50
+
+```
