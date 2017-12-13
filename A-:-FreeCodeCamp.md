@@ -120,7 +120,7 @@ var myList = [["Chocolate Bar",13],["Lamud",44],["Durien",22],["Cheesebite",66],
 
 ### Write Reusable JavaScript with Functions
 
-```
+```js
 // Example
 function ourReusableFunction() {
   console.log("Heyya, World");
@@ -144,7 +144,7 @@ reusableFunction();
 
 ### Passing Values to Functions with Arguments
 
-```
+```js
 // Example
 function ourFunctionWithArgs(a, b) {
   console.log(a - b);
