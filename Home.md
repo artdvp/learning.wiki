@@ -2,6 +2,10 @@
 
 ## Bookmark devdev
 
+### Resource Web Developer
+
+- [Mozilla](https://developer.mozilla.org/en-US/)
+
 ### Github
 
 - [hub github](https://github.com/github/hub)
