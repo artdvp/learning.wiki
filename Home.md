@@ -1,4 +1,4 @@
-# Welcome to the learning wiki!
+# Welcome to the Learning wiki!
 
 ## Bookmark devdev
 
@@ -10,6 +10,20 @@
 
 - [hub github](https://github.com/github/hub)
 
+### Docker
+
+> Docker
+- Main site > https://www.docker.com/
+- hub > https://hub.docker.com/
+- cheatsheet > https://dockercheatsheet.painlessdocker.com/
+
+## Static Site Generater
+
+> React : Gasby
+- Site > https://www.gatsbyjs.org/
+- Github > https://github.com/gatsbyjs/gatsby
+
+------------------------
 
 ### Youtube Channel
 
@@ -32,3 +46,19 @@
 - [9arm](https://www.youtube.com/channel/UCoiEtD4v1qMAqHV5MDI5Qpg)
 
 - [iLoveToGoDotCOM](https://www.youtube.com/user/iLoveToGoDotCOM/videos)
+
+--------------------------------
+## Other
+
+### Medium
+
+> IFTTT Medium Claps
+- https://github.com/artdvp/medium/issues
+
+### Developer Cool
+
+> Vicky || design and develop girl
+- Personal Site > https://vickylai.io/
+- Codepen > https://codepen.io/hivickylai/
+- Github > https://github.com/hivickylai
+- Twitter > https://twitter.com/hivickylai
