@@ -12,4 +12,5 @@
 ### Boot Camp
 
 > HackReactor
-- [ ] [hackreactor](https://www.hackreactor.com/)
+- [hackreactor](https://www.hackreactor.com/)
+- slack >> https://reactor-prep.slack.com/
