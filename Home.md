@@ -1,5 +1,9 @@
 # Welcome to the Learning wiki!
 
+## News Following
+
+- [lobste News](https://lobste.rs/)
+
 ## Bookmark devdev
 
 ### Resource Web Developer
