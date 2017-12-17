@@ -1,27 +1,15 @@
 # Web Stack
 
-## Docker
+## Learning Things
 
-> Docker
-- Main site > https://www.docker.com/
-- hub > https://hub.docker.com/
-- cheatsheet > https://dockercheatsheet.painlessdocker.com/
+### Javascript
 
-## Static Site
+> Book
 
-> React : Gasby
-- Site > https://www.gatsbyjs.org/
-- Github > https://github.com/gatsbyjs/gatsby
+- [ ] [Eloquent JavaScript second edition](http://eloquentjavascript.net/)
 
-## Medium
 
-> IFTTT Medium Claps
-- https://github.com/artdvp/medium/issues
+### Boot Camp
 
-## Developer Cool
-
-> Vicky || design and develop girl
-- Personal Site > https://vickylai.io/
-- Codepen > https://codepen.io/hivickylai/
-- Github > https://github.com/hivickylai
-- Twitter > https://twitter.com/hivickylai
+> HackReactor
+- [ ] [hackreactor](https://www.hackreactor.com/)
