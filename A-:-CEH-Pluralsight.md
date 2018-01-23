@@ -227,7 +227,7 @@ cl ptrs.c /Zi
 
 - Search Engines
 - Websites
-- Whois
+- Whois > http://whois.domaintools.com/
 - PING & DNS
 
 > www.hackthissite.org
@@ -236,4 +236,5 @@ Using Websites
 - Target website
 
 > https://www.httrack.com/page/2/
+
 > https://www.w3-tools.com/link_extractor.html
